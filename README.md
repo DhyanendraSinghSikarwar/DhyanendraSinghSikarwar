@@ -4,6 +4,12 @@
 
 ---
 
+### 👤 Summary
+
+Data Scientist with 5 years of experience building and deploying production ML for lead scoring, credit risk and predictive analytics. Currently managing ML-driven lead scoring across 3 programmes at ISB; previously shipped Django-served models and optimised data pipelines for 50-70% faster runtimes. Strong in Python, SQL and AWS, with end-to-end ownership from feature engineering to deployment and monitoring.
+
+---
+
 ### 🛠 Tech Stack
 
 **Programming & Data Science**  
@@ -66,14 +72,3 @@
 - ✍️ [Medium](https://medium.com/@dhyanendra.singh)
 - 📞 Phone: +91 8054276810
 - 📍 Location: Hyderabad, India
-
----
-
-### 🧩 Featured Projects
-
-- 🚧 **Lead Intelligence Platform** (in progress) - End-to-end lead scoring with RAG assistant: PySpark, MLflow, FastAPI + Docker, GitHub Actions CI/CD, AWS (S3, ECS, EMR), Evidently drift monitoring
-- 🏠 **[ML-Powered Real Estate Intelligence Tool](https://github.com/DhyanendraSinghSikarwar/ML-Powered-Real-Estate-Intelligence-Tool)** - Random Forest price predictor (R²=0.901, MAE=0.116), Streamlit/Plotly dashboard, hybrid TF-IDF + location recommender
-- 🔗 [EDA on Titanic Dataset](https://github.com/DhyanendraSinghSikarwar/EDA_Titanic) - Comprehensive exploratory data analysis
-- 🔗 [Financial Market Data Processor](https://github.com/DhyanendraSinghSikarwar/financial-data-processor) - Python pipeline for European market data analysis
-- 🔗 [ML Model Optimization Toolkit](https://github.com/DhyanendraSinghSikarwar/ml-optimization) - Tools for model performance enhancement
-- 🔗 [Django Categorization API](https://github.com/DhyanendraSinghSikarwar/django-categorization-api) - Scalable API with multiprocessing support

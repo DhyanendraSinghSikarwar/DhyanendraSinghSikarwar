@@ -2,22 +2,6 @@
 <h1 align="center">Hi 👋, I'm Dhyanendra Singh</h1>
 <h3 align="center">📊 Data Scientist | 🤖 Machine Learning & Predictive Modelling</h3>
 
-<!-- GitHub Stats Card -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DhyanendraSinghSikarwar&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=DhyanendraSinghSikarwar&theme=radical&hide_border=true" />
-</p>
-
----
-
-### 🧑‍💻 About Me
-
-- 💼 5 years of experience in **Data Science, Machine Learning and Predictive Analytics**
-- 📈 Managing ML-driven lead scoring across 3 programmes at **Indian School of Business (ISB)**
-- ⚡ Shipped Django-served models and optimised data pipelines for 50-70% faster runtimes
-- 🌱 End-to-end ownership: feature engineering → deployment → monitoring
-- 🎓 M.Tech from MANIT Bhopal | B.Tech from LPU | GATE 2017 (AIR-3423)
-
 ---
 
 ### 🛠 Tech Stack
@@ -59,24 +43,6 @@
 
 ---
 
-### 💼 Professional Experience
-
-**Data Scientist (Manager) @ Indian School of Business (ISB), Hyderabad** | Sep 2025 - Present  
-- Built and deployed lead scoring models for 3 academic programmes; conversion on top 900 scored leads rose from 3% to ~33% (11x)
-- Owned end-to-end ML pipelines (feature engineering, training, evaluation, deployment) scoring ~10K leads
-- Enabled admissions to prioritise high-propensity leads vs. earlier targeting of ~1 lakh leads across 3 outreach rounds
-
-**Data Scientist @ CodeNote It Sol Pvt Ltd** | Jan 2023 - Sep 2025  
-- Built credit-eligibility (Kreditz) scoring on European financial data; cut processing time by 50%+
-- Migrated legacy logic to Django APIs with multiprocessing (70% faster execution)
-- Optimised MySQL queries (50%+ faster) and a Python categorisation script (50% faster)
-- Developed Scikit-learn predictive models and scalable ingestion/transformation pipelines served behind APIs
-
-**Associate Data Analyst @ Netlink Soft Pvt Ltd** | Jan 2022 - Dec 2022  
-- Analysed dashboard usage and surfaced trends in Excel; resolved client data discrepancies; managed MySQL access roles
-
----
-
 ### 🏆 Achievements
 
 - 🏅 Growth Achiever Award from CodeNote It Sol Pvt Ltd (Dec 2024)
@@ -111,7 +77,3 @@
 - 🔗 [Financial Market Data Processor](https://github.com/DhyanendraSinghSikarwar/financial-data-processor) - Python pipeline for European market data analysis
 - 🔗 [ML Model Optimization Toolkit](https://github.com/DhyanendraSinghSikarwar/ml-optimization) - Tools for model performance enhancement
 - 🔗 [Django Categorization API](https://github.com/DhyanendraSinghSikarwar/django-categorization-api) - Scalable API with multiprocessing support
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhyanendraSinghSikarwar&layout=compact&theme=tokyonight" />
-</p>

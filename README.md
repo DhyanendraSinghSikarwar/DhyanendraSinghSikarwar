@@ -106,7 +106,7 @@
 ### 🧩 Featured Projects
 
 - 🚧 **Lead Intelligence Platform** (in progress) - End-to-end lead scoring with RAG assistant: PySpark, MLflow, FastAPI + Docker, GitHub Actions CI/CD, AWS (S3, ECS, EMR), Evidently drift monitoring
-- 🏠 **ML-Powered Real Estate Intelligence Tool** - Random Forest price predictor (R²=0.901, MAE=0.116), Streamlit/Plotly dashboard, hybrid TF-IDF + location recommender
+- 🏠 **[ML-Powered Real Estate Intelligence Tool](https://github.com/DhyanendraSinghSikarwar/ML-Powered-Real-Estate-Intelligence-Tool)** - Random Forest price predictor (R²=0.901, MAE=0.116), Streamlit/Plotly dashboard, hybrid TF-IDF + location recommender
 - 🔗 [EDA on Titanic Dataset](https://github.com/DhyanendraSinghSikarwar/EDA_Titanic) - Comprehensive exploratory data analysis
 - 🔗 [Financial Market Data Processor](https://github.com/DhyanendraSinghSikarwar/financial-data-processor) - Python pipeline for European market data analysis
 - 🔗 [ML Model Optimization Toolkit](https://github.com/DhyanendraSinghSikarwar/ml-optimization) - Tools for model performance enhancement
